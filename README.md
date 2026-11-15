@@ -19,7 +19,6 @@ assignment/
 └── Phase1/
     ├── report/    Phase 1 report (PDF, IEEE format)
     ├── code/      Exploratory data analysis code
-    ├── results/   Summary tables (e.g., Car_Hacking_EDA_Summary.csv)
     └── figures/   Figures used in the report
 ```
 
