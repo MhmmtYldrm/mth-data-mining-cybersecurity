@@ -1,0 +1,13 @@
+Platform: Google Colab
+Operating system: Linux-6.6.159+-x86_64-with-glibc2.39
+Python: 3.13.18
+CPU: Intel(R) Xeon(R) CPU @ 2.00GHz (2 cores)
+RAM: 12.7 GB
+GPU: Tesla T4 (not used by the models)
+
+Libraries:
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+numba==0.64.0
+matplotlib==3.10.0

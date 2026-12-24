@@ -1,0 +1,10 @@
+Model,Parameter,Value,Macro F1
+Logistic Regression,alpha,0.0001,0.9688528730976307
+Logistic Regression,alpha,0.001,0.9662344476516374
+Logistic Regression,alpha,0.01,0.7677612150658283
+Decision Tree,max_depth,8.0,0.9991359203263069
+Decision Tree,max_depth,12.0,0.9990484650277374
+Decision Tree,max_depth,16.0,0.9990484650277374
+Random Forest,max_depth,8.0,0.998811054641575
+Random Forest,max_depth,12.0,0.9988642733969577
+Random Forest,max_depth,16.0,0.9988404714110966
